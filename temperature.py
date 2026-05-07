@@ -1,4 +1,8 @@
-def isoverheating(temp_c):
+def is_overheating(temp_c):
+    if not isinstance(temp_c, (int, float)):
+        raise TypeError("Invalid type")
+
     if temp_c < 0:
-        raise ValueError("Reading error")
+        raise ValueError("Sensor error: negative temperature")
+
     return temp_c > 80
