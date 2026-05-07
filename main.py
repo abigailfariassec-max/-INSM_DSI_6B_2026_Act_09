@@ -4,9 +4,9 @@ try:
     temp = float(input("Ingrese temperatura: "))
 
     if is_overheating(temp):
-        print("ALARMA: Temperatura alta")
+        print("⚠️ ALARMA: Temperatura alta")
     else:
-        print("Temperatura normal")
+        print("✅ Temperatura normal")
 
 except ValueError:
-    print("Error: ingreso inválido")
+    print("❌ Error: ingreso inválido")
