@@ -28,3 +28,5 @@ Aplicación simple en Python para monitorear la temperatura de un equipo industr
 ## Autor
 
 Proyecto realizado con Git y GitHub.
+
+Linea de prueba
